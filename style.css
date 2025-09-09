@@ -1,0 +1,439 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@300&family=Varela+Round&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Tilt+Prism&family=Ubuntu:wght@300&family=Varela+Round&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Tilt+Prism&family=Ubuntu:wght@300&family=Varela+Round&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kablammo&family=Tilt+Prism&family=Ubuntu:wght@300&family=Varela+Round&display=swap');
+body{
+    background-color: black;
+}
+.logo{
+    padding-right: 300px;
+    padding-top: 15px;
+    
+}
+.nav{
+    color: aliceblue;
+    display: flex;
+    justify-content: space-evenly;
+    font-family:Kablammo;
+    font-size:20px; 
+}
+.nav-sub{
+    display: flex;
+    padding-left: 400px;
+}
+
+.act-container{
+    padding-top: 100px;
+}
+#act{
+    font-family: Tilt Prism;
+    font-size: 50px;
+    color: rgb(171, 3, 3);
+    
+    margin-left: 70px;
+}
+.box-container{
+    display: flex;
+    
+    padding-top: 20px;
+}
+#box1{
+    height:40vh;
+    width:15vw;
+    border:2px solid red;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+    color: aliceblue;
+}
+#box2{
+    height:40vh;
+    width:15vw;
+    border:2px solid rgb(244, 38, 38);
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+    
+}
+#box3{
+    height:40vh;
+    width:15vw;
+    border:2px solid rgb(224, 83, 83);
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box4{
+    height:40vh;
+    width:15vw;
+    border:2px solid rgb(208, 115, 115);
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box5{
+    height:40vh;
+    width:15vw;
+    border:2px solid rgb(235, 145, 145);
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+.adv-container{
+    padding-top: 60px;
+}
+#adv{
+    font-family: Tilt Prism;
+    font-size: 50px;
+    color:darkorange;
+    
+    margin-left: 70px;
+}
+.box-container{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 20px;
+}
+#box6{
+    height:40vh;
+    width:15vw;
+    border:2px solid orangered;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box7{
+    height:40vh;
+    width:15vw;
+    border:2px solid rgb(245, 85, 27);
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box8{
+    height:40vh;
+    width:15vw;
+    border:2px solid rgb(235, 109, 63);
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box9{
+    height:40vh;
+    width:15vw;
+    border:2px solid rgb(228, 139, 107);
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box10{
+    height:40vh;
+    width:15vw;
+    border:2px solid rgb(246, 173, 147);
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+.arc-container{
+    padding-top: 60px;
+}
+#arc{
+    font-family: Tilt Prism;
+    font-size: 50px;
+    color:#FFB700;
+    
+    margin-left: 70px;
+}
+.box-container{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 20px;
+}
+#box11{
+    height:40vh;
+    width:15vw;
+    border:2px solid #FFC300;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box12{
+    height:40vh;
+    width:15vw;
+    border:2px solid #FFD000;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box13{
+    height:40vh;
+    width:15vw;
+    border:2px solid #FFDD00;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box14{
+    height:40vh;
+    width:15vw;
+    border:2px solid #FFEA00;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box15{
+    height:40vh;
+    width:15vw;
+    border:2px solid #ffb627;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+.board-container{
+    padding-top: 60px;
+}
+#board{
+    font-family: Tilt Prism;
+    font-size: 50px;
+    color:#73A942;
+    
+    margin-left: 70px;
+}
+.box-container{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 20px;
+}
+#box16{
+    height:40vh;
+    width:15vw;
+    border:2px solid #143601;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box17{
+    height:40vh;
+    width:15vw;
+    border:2px solid #1A4301;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box18{
+    height:40vh;
+    width:15vw;
+    border:2px solid #245501;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box19{
+    height:40vh;
+    width:15vw;
+    border:2px solid #538D22;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box20{
+    height:40vh;
+    width:15vw;
+    border:2px solid #AAD576;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+.card-container{
+    padding-top: 60px;
+}
+#card{
+    font-family: Tilt Prism;
+    font-size: 50px;
+    color:#3FC1C0;
+    
+    margin-left: 70px;
+}
+.box-container{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 20px;
+}
+#box21{
+    height:40vh;
+    width:15vw;
+    border:2px solid #1A5B92;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box22{
+    height:40vh;
+    width:15vw;
+    border:2px solid #16679A;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box23{
+    height:40vh;
+    width:15vw;
+    border:2px solid #0F80AA;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box24{
+    height:40vh;
+    width:15vw;
+    border:2px solid #0899BA;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box25{
+    height:40vh;
+    width:15vw;
+    border:2px solid #00B2CA;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+.casual-container{
+    padding-top: 60px;
+}
+#cas{
+    font-family: Tilt Prism;
+    font-size: 50px;
+    color:#7A5855;
+    
+    margin-left: 70px;
+}
+.box-container{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 20px;
+}
+#box26{
+    height:40vh;
+    width:15vw;
+    border:2px solid #231C2D;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box27{
+    height:40vh;
+    width:15vw;
+    border:2px solid #2C2337;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box28{
+    height:40vh;
+    width:15vw;
+    border:2px solid #3D314A;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box29{
+    height:40vh;
+    width:15vw;
+    border:2px solid #533C50;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box30{
+    height:40vh;
+    width:15vw;
+    border:2px solid #684756;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+.edu-container{
+    padding-top: 60px;
+}
+#edu{
+    font-family: Tilt Prism;
+    font-size: 50px;
+    color:#9D4EDD;
+    
+    margin-left: 70px;
+}
+.box-container{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 20px;
+}
+#box31{
+    height:40vh;
+    width:15vw;
+    border:2px solid #240046;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box32{
+    height:40vh;
+    width:15vw;
+    border:2px solid #3C096C;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box33{
+    height:40vh;
+    width:15vw;
+    border:2px solid #5A189A;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box34{
+    height:40vh;
+    width:15vw;
+    border:2px solid #7B2CBF;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box35{
+    height:40vh;
+    width:15vw;
+    border:2px solid #C77DFF;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+.music-container{
+    padding-top: 60px;
+}
+#music{
+    font-family: Tilt Prism;
+    font-size: 50px;
+    color:#F8F9FA;
+    
+    margin-left: 70px;
+}
+.box-container{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 20px;
+}
+#box36{
+    height:40vh;
+    width:15vw;
+    border:2px solid #6C757D;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box37{
+    height:40vh;
+    width:15vw;
+    border:2px solid #ADB5BD;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box38{
+    height:40vh;
+    width:15vw;
+    border:2px solid #CED4DA;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box39{
+    height:40vh;
+    width:15vw;
+    border:2px solid #DEE2E6;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+#box40{
+    height:40vh;
+    width:15vw;
+    border:2px solid #E9ECEF;
+    margin-left:10px ;
+    border-radius: 50px 50px ;
+}
+.word-container{
+    padding-top: 60px;
+}
+.cover{
+    border-radius: 50px 50px;
+    
+}
+.name{
+    
+    font-size: 25px;
+    color: aliceblue;
+}
